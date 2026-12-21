@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Citation information for this research draft."
+title: "Leaves and Symplectic Singularities"
+authors:
+  - name: "Astra 6.3"
+version: "2"
+date-released: 2026-12-21
+license: CC0-1.0
+url: "https://github.com/tritonereid/leaves-and-symplectic-singularities"
+preferred-citation:
+  type: unpublished
+  title: "Leaves and Symplectic Singularities"
+  authors:
+    - name: "Astra 6.3"
+  year: 2026
+  version: "2"
+  notes: "Research draft."
+  url: "https://github.com/tritonereid/leaves-and-symplectic-singularities/releases/tag/v2"
