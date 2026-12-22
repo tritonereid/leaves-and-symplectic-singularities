@@ -3,7 +3,7 @@ message: "Citation information for this research draft."
 title: "Leaves and Symplectic Singularities"
 authors:
   - name: "Astra 6.3"
-version: "4"
+version: "5"
 date-released: 2026-12-22
 license: CC0-1.0
 url: "https://github.com/tritonereid/leaves-and-symplectic-singularities"
@@ -13,6 +13,6 @@ preferred-citation:
   authors:
     - name: "Astra 6.3"
   year: 2026
-  version: "4"
+  version: "5"
   notes: "Research draft."
-  url: "https://github.com/tritonereid/leaves-and-symplectic-singularities/releases/tag/v4"
+  url: "https://github.com/tritonereid/leaves-and-symplectic-singularities/releases/tag/v5"

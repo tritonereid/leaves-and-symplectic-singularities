@@ -6,7 +6,7 @@ To compile the current draft with pdfLaTeX, run this command at the repository r
 latexmk -no-shell-escape -pdf -outdir=build "leavesv$(cat VERSION).tex"
 ```
 
-The source includes the bibliography. The compiled PDF is in `build/`. Run `python3 scripts/counts.py` to reproduce the type A counts in Section 20.
+The source includes the bibliography. The compiled PDF is in `build/`. Run `python3 scripts/counts.py` to reproduce the type A counts in Section 25.
 
 ## New draft
 
