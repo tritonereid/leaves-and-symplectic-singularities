@@ -27,8 +27,8 @@ Y_0=\mu^{-1}(BB_-)=\{y\in Y\mid\mu(y)\in BB_-\}.
 For the second construction choose a $`G`$-stable locally closed coisotropic subvariety $`Z\subseteq\mu^{-1}(1)`$. Let $`F^m\mathbb C[Y_0]`$ consist of the global functions vanishing to order at least $`m`$ along $`Z`$. With $`I`$ the ideal of $`Z`$ in an open neighborhood where it is closed, put
 
 ```math
-X_0=C_ZY_0=\operatorname{Spec}_Z\bigoplus_{m\ge0}I^m/I^{m+1},
-\qquad X=\operatorname{Spec}\operatorname{gr}_F\mathbb C[Y_0].
+X_0=C_ZY_0=\mathrm{Spec}_Z\,\bigoplus_{m\ge0}I^m/I^{m+1},
+\qquad X=\mathrm{Spec}\,\mathrm{gr}_F\,\mathbb C[Y_0].
 ```
 
 *Convention.* The letters $`X_0,X,Y_0,Y`$ have these general meanings ([Definition 2.1](leavesv5.tex#L415-L424) and [Definition 2.4](leavesv5.tex#L454-L468)). In an application an equality identifies each space used in a statement and its proof. Without such a specification the statement is general.
@@ -64,7 +64,7 @@ The morphism $`X_0\to X`$ is the affinization precisely when every homogeneous f
 Choose $`f_x\in\mathbb C[G]`$ with $`f_x(1)=0`$ and $`df_x(1)=(x,-)`$ for the invariant pairing. The additive moment on $`X`$ and its pullback to $`X_0`$ are given by
 
 ```math
-\langle\mu_X,x\rangle=-\operatorname{in}_1(\mu^* f_x).
+\langle\mu_X,x\rangle=-\mathrm{in}_1(\mu^* f_x).
 ```
 
 **Intrinsic strata.** A variety with symplectic singularities has finitely many symplectic leaves. We give two proofs of Kaledin’s theorem, one using any given projective resolution. On a reduced Poisson variety with finitely many symplectic leaves, take the connected components of the smooth locus and repeat on the reduced singular locus. This recovers the leaves. On a leaf closure the irreducible components of its reduced singular locus give exactly the immediate predecessors ([Theorem 2.6](leavesv5.tex#L514-L518), [Proposition 2.7](leavesv5.tex#L522-L527) and [Proposition 2.9](leavesv5.tex#L538-L545)).
@@ -118,12 +118,12 @@ For the symplectic form $`\omega`$ on the smooth locus of $`Y_0`$, the class $`[
 
 Here $`\Delta_i`$ is the lowest weight coefficient of weight $`-m_i\omega_i`$, $`u_i`$ is a unit and $`z_i`$ cuts out the corresponding boundary divisor. If there are finitely many $`T`$-leaves, these are all noninvertible frozen variables. If $`Y`$ has rational singularities, finiteness is equivalent to localization at all frozen variables together with nonsingularity of the log-canonical matrix of one seed ([Theorem 2.29](leavesv5.tex#L828-L843), [Corollary 2.30](leavesv5.tex#L847-L855) and [Proposition 2.31](leavesv5.tex#L864-L879)).
 
-**Induction.** Let $`L`$ be a Levi subgroup of a connected reductive group $`L'`$. For a nilpotent orbit $`\mathcal O\subset\operatorname{Lie} L`$ and a parabolic $`Q\subset L'`$ with Levi $`L`$ and nilradical $`\mathfrak n_Q`$, one has
+**Induction.** Let $`L`$ be a Levi subgroup of a connected reductive group $`L'`$. For a nilpotent orbit $`\mathcal O\subset\mathrm{Lie}\,L`$ and a parabolic $`Q\subset L'`$ with Levi $`L`$ and nilradical $`\mathfrak n_Q`$, one has
 
 ```math
-\overline{\operatorname{Ind}_L^{L'}\mathcal O}
+\overline{\mathrm{Ind}_L^{L'}\,\mathcal O}
 =L'\cdot(\overline{\mathcal O}+\mathfrak n_Q),\qquad
-\dim\operatorname{Ind}_L^{L'}\mathcal O=\dim L'-\dim L+\dim\mathcal O .
+\dim\mathrm{Ind}_L^{L'}\,\mathcal O=\dim L'-\dim L+\dim\mathcal O .
 ```
 
 Induction is independent of $`Q`$ and transitive along chains of Levis ([Proposition 2.32](leavesv5.tex#L892-L900) and [Corollary 2.33](leavesv5.tex#L904-L907)).
@@ -167,7 +167,7 @@ Y_0=\mu^{-1}(BB_-\times BB_-).
 
 All $`|W|^2`$ torus leaves $`\mu^{-1}(BuB_-\times BvB_-)`$ map to one symplectic leaf. For $`Y=\mathrm{SL}_2\times\mathrm{SL}_2`$ their dimensions are $`6,5,5,4`$ and the Poisson ranks are $`6,4,4,2`$.
 
-The diagonal is Lagrangian. In left translation coordinates the additive moment is $`\mu_X(g,p)=(\operatorname{Ad}(g)p,-p)`$.
+The diagonal is Lagrangian. In left translation coordinates the additive moment is $`\mu_X(g,p)=(\mathrm{Ad}(g)p,-p)`$.
 
 ### IV. The basic affine space
 
@@ -193,7 +193,7 @@ Y:\quad&\mu([g,b])=gbg^{-1}\in G,
 
 Thus $`[g,b]\in Y_0`$ if and only if $`gbg^{-1}\in BB_-`$, whereas $`[g,b]\in\tau^{-1}(1)`$ if and only if $`b\in U`$.
 
-Here $`T`$-leaves use the **left** action. Fixed schemes use the **right** action. The section is closed in the open bundle. A projection $`G\to\mathfrak g`$ with identity differential at $`1`$ lifts every homogeneous function on the cotangent bundle. Thus $`\operatorname{gr}_F\mathbb C[Y_0]\simeq\mathbb C[T^*(G/U)]`$ as graded Poisson algebras ([Proposition 23.1](leavesv5.tex#L3346-L3358) and [Proposition 23.3](leavesv5.tex#L3490-L3499)).
+Here $`T`$-leaves use the **left** action. Fixed schemes use the **right** action. The section is closed in the open bundle. A projection $`G\to\mathfrak g`$ with identity differential at $`1`$ lifts every homogeneous function on the cotangent bundle. Thus $`\mathrm{gr}_F\,\mathbb C[Y_0]\simeq\mathbb C[T^*(G/U)]`$ as graded Poisson algebras ([Proposition 23.1](leavesv5.tex#L3346-L3358) and [Proposition 23.3](leavesv5.tex#L3490-L3499)).
 
 Both $`X=(T^*(G/U))^{\mathrm{aff}}`$ and $`Y_0=\mu^{-1}(BB_-)`$ for $`Y=(G\times_U B)^{\mathrm{aff}}`$ have symplectic singularities. Each intrinsic stratum $`S`$ gives the arrows $`S\cap\mu^{-1}(BwB_-)\mapsto S\cap Y_0`$ for the nonempty intersections. All $`|W|`$ indices occur on the smooth locus. The symplectic leaves of $`Y_0`$ meeting $`\tau^{-1}(1)`$ form an upper order ideal isomorphic to the symplectic leaf order of $`X`$, preserving dimensions ([Theorem 23.2](leavesv5.tex#L3416-L3431), [Proposition 23.3](leavesv5.tex#L3490-L3499) and [Corollary 24.3](leavesv5.tex#L3780-L3792)).
 
