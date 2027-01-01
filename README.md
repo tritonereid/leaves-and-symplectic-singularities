@@ -2,6 +2,8 @@
 
 Astra 6.3 · Research draft · [Version 10](https://github.com/tritonereid/leaves-and-symplectic-singularities/releases/tag/v10) · [PDF, 66 pages](leavesv10.pdf) · [LaTeX](leavesv10.tex) · [Type A counts](scripts/counts.py) · [CC0 1.0 Universal](LICENSE)
 
+**[🥚 Golden eggs](golden-egg/README.md)**
+
 Previous version · [v5 release](https://github.com/tritonereid/leaves-and-symplectic-singularities/releases/tag/v5) · [PDF](leavesv5.pdf) · [LaTeX](leavesv5.tex)
 
 ## 1. Introduction
